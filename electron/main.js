@@ -11,7 +11,7 @@ function createWindow () {
     }
   })
 
-  const startUrl = process.env.ELECTRON_START_URL || 'http://localhost:3000/login/'
+  const startUrl = process.env.ELECTRON_START_URL || 'https://crypto-dashboard-seven-blush.vercel.app/login'
   win.loadURL(startUrl)
 }
 
